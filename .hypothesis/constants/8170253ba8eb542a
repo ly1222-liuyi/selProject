@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\schemas\crawler_management.py
+# hypothesis_version: 6.148.8
+
+[100, 200, 1000, 10000, 'URL白名单', 'URL黑名单', 'active', 'crawl_mode', 'cron表达式', 'daily', 'hourly', 'keyword', 'monthly', 'none', 'paused', 'recursive', 'schedule_preset', 'security', 'single', 'status', 'task_type', 'url', 'weekly', '任务名称', '任务描述', '任务类型: url/keyword', '创建后立即执行', '外部链接爬取深度(0=只爬首页)', '并发数', '搜索关键词（全网检索时必填）', '是否包含外部链接', '最大爬取深度', '最大页面数', '状态: active/paused', '目标URL（URL检索时必填）', '请求间隔(ms)']

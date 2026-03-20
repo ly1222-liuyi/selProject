@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\monitoring.py
+# hypothesis_version: 6.148.8
+
+[0.1, 0.3, 0.5, 5.0, 100, '%Y-%m-%d %H:%M:%S', 'CRITICAL', 'Crawl activity', 'DEBUG', 'ERROR', 'INFO', 'Query activity', 'System error', 'WARNING', 'active_alerts', 'active_crawls', 'active_queries', 'campus_knowledge', 'crawl', 'crawl_error_rate', 'crawl_total', 'critical', 'error', 'error_count', 'error_rate', 'error_total', 'error_type', 'failed', 'high', 'logs', 'low', 'medium', 'prometheus_metrics', 'query', 'query_response_time', 'query_total', 'r', 'raw', 'retrieval_method', 'severity', 'status', 'success', 'timestamp', 'total_alerts', 'utf-8', '查询响应时间过长', '爬虫任务失败率过高']

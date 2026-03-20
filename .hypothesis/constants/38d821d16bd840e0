@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\ocr\tesseract_engine.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.5, 100.0, '--psm 6', 'chi_sim+chi_tra+eng', 'conf']

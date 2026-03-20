@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\query_agent.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.3, 0.5, 0.7, 0.8, 1.0, 200, '\n\n操作步骤：\n', '\n其他相关信息：\n', 'LLM客户端未初始化', 'Playwright操作成功', 'Playwright自动化功能未启用', 'confidence', 'content', 'department', 'document', 'domain', 'extracted_content', 'knowledge_base', 'live_operation', 'none', 'operation_steps', 'playwright', 'query', 'relevance', 'retrieval_method', 'score', 'snippet', 'sources', 'success', 'timestamp', 'title', 'type', 'url', 'web', 'web_search', '【信息来源】\n', '图书馆', '奖学金', '学工', '实时网页操作结果', '教务', '无法推断目标URL', '知识库结果不满意，尝试网络搜索', '网络搜索功能未启用', '请输入您的问题。', '选课']

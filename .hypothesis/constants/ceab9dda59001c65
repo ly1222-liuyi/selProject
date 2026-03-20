@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\api\query_agent.py
+# hypothesis_version: 6.148.8
+
+[500, '/answer', '/api/query', '/format', 'confidence', 'formatted_answer', 'query', 'retrieval_method', '信息来源', '原始查询', '时间戳', '来源URL', '来源摘要', '来源标题', '来源类型', '查询字符串', '检索方法', '用户ID（可选）', '用户查询', '相关度', '答案内容', '置信度']

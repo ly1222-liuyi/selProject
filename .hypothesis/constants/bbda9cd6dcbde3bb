@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\models\policy_document.py
+# hypothesis_version: 6.148.8
+
+[200, 500, 1000, 'active', 'content', 'content_hash', 'crawl_date', 'crawler', 'last_update_date', 'policy_documents', 'postgresql', 'source_type', 'status', 'utf-8']

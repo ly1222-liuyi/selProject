@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\crawler.py
+# hypothesis_version: 6.148.8
+
+[100, 500, 'Max retries exceeded', 'a', 'content', 'created', 'description', 'documents_created', 'documents_updated', 'error', 'errors', 'extract_fields', 'href', 'html', 'html.parser', 'http', 'https', 'metadata', 'pages_crawled', 'selector', 'success', 'timestamp', 'title', 'updated', 'url', '未命名文档']

@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\api\crawler.py
+# hypothesis_version: 6.148.8
+
+['/api/crawler', '/tasks', '/tasks/trigger-all', 'active', 'active_tasks', 'celery_task_id', 'crawler', 'message', 'success', '没有活跃的爬取任务', '爬取任务已提交到队列']

@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\playwright_mcp.py
+# hypothesis_version: 6.148.8
+
+[500, 30000, 'action', 'body', 'cancel', 'cancelled', 'click', 'complete', 'completed', 'completed_steps', 'current_step', 'description', 'domcontentloaded', 'down', 'error', 'extract', 'extract_structured', 'extracted_content', 'failed', 'navigate', 'networkidle', 'operation_steps', 'running', 'screenshot', 'screenshots', 'scroll', 'start', 'status', 'success', 'timeout', 'timestamp', 'total_steps', 'type', 'url', 'wait', '截图完成（base64）', '操作完成', '操作已取消', '未开始', '浏览器启动成功', '浏览器已关闭', '页面加载完成', '页面未初始化']

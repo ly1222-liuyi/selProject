@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\api\crawler_management.py
+# hypothesis_version: 6.148.8
+
+[100, 1000, '/config', '/history', '/tasks', '/tasks/{task_id}', 'active', 'crawler-management', 'paused', 'recursive', 'running', 'schedule', 'schedule_preset', 'status', '任务已在运行中', '任务未在运行中', '任务正在运行中', '任务正在运行中，无法删除', '任务正在运行中，无法编辑', '无效的URL格式', '无效的cron表达式']

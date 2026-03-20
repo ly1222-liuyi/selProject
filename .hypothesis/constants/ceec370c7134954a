@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\schemas\crawler_task.py
+# hypothesis_version: 6.148.8
+
+[200, 'CSS选择器或XPath', 'Cron表达式', 'Cron表达式格式无效', 'schedule', '任务名称', '任务描述', '是否跟踪链接', '最大爬取深度', '爬取规则列表', '目标URL', '要提取的字段列表']

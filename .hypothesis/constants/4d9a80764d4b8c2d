@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\database.py
+# hypothesis_version: 6.148.8
+
+['charset', 'client_encoding', 'mysql', 'postgresql', 'utf8', 'utf8mb4']

@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\web_search.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.05, 0.5, 1.0, 30.0, 'Content-Type', 'SearXNG基础URL未配置', 'Tavily API密钥未配置', 'api_key', 'application/json', 'basic', 'content', 'domain', 'format', 'include_answer', 'include_raw_content', 'json', 'language', 'max_results', 'pageno', 'publish_date', 'q', 'query', 'results', 'score', 'search_depth', 'searxng', 'snippet', 'tavily', 'title', 'url', 'zh', '搜索查询为空']

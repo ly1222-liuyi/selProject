@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\models\crawler_task.py
+# hypothesis_version: 6.148.8
+
+[100, 200, 1000, 'CrawlRule', 'active', 'crawler_tasks', 'extract_fields', 'follow_links', 'max_depth', 'selector']

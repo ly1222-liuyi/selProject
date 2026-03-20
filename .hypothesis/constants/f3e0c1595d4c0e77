@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\tasks\crawler_tasks.py
+# hypothesis_version: 6.148.8
+
+[0.0, 100, 300, 'Unknown', 'active', 'celery_task_id', 'documents_created', 'documents_updated', 'duration', 'end_time', 'error', 'errors', 'failed', 'failed_tasks', 'message', 'pages_crawled', 'running', 'start_time', 'success', 'successful_tasks', 'task_id', 'task_name', 'task_results', 'total_tasks', '任务已提交到队列', '开始执行所有活跃的爬取任务']

@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\models\crawler_task.py
+# hypothesis_version: 6.148.8
+
+[100, 200, 500, 1000, 'CrawlRule', 'active', 'concurrent_requests', 'crawl_mode', 'crawl_rules', 'crawler_tasks', 'created_at', 'external_link_depth', 'extract_fields', 'follow_links', 'max_depth', 'max_pages', 'recursive', 'request_interval', 'selector', 'status', 'task_type', 'total_runs', 'updated_at', 'url', 'url_exclude_patterns', 'url_include_patterns']

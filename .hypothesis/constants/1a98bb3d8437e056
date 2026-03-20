@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\api\document.py
+# hypothesis_version: 6.148.8
+
+[500, '/api/document', '/parse', '/parse-structured', '/segment', '[ \\t]+', '[\\w.-]+@[\\w.-]+\\.\\w+', '\\n', '\\n\\n', '\\n{3,}', 'content', 'document', 'https?://[^\\s]+', 'paragraph', 'title', 'type', 'unknown']

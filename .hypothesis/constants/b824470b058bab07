@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\tasks\crawler_tasks.py
+# hypothesis_version: 6.148.8
+
+[0.0, 100, 300, '; ', 'Unknown', 'Unknown error', 'active', 'celery_task_id', 'completed', 'documents_created', 'documents_updated', 'duration', 'end_time', 'error', 'errors', 'failed', 'failed_tasks', 'keyword', 'max_depth', 'max_pages', 'message', 'pages_crawled', 'provider', 'running', 'scanned_count', 'search', 'searxng_url', 'security', 'seed_urls', 'start_time', 'success', 'successful_tasks', 'target_domain', 'task_id', 'task_name', 'task_results', 'task_type', 'tavily_key', 'time', 'total_tasks', 'web_search', '任务已提交到队列', '开始执行所有活跃的爬取任务']

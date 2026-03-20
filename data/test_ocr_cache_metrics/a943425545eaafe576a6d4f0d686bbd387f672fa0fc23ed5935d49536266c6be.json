@@ -1,0 +1,7 @@
+{
+  "url": "https://test.com/image1.jpg",
+  "text": "Extracted text",
+  "confidence": 0.95,
+  "timestamp": "2026-01-25T11:05:25.258147",
+  "version": "1.0"
+}

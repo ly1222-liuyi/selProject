@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\main.py
+# hypothesis_version: 6.148.8
+
+['*', '/', '/health', '__main__', 'app.main:app', 'connected', 'disconnected', 'healthy', 'message', 'qdrant', 'redis', 'running', 'status', 'version', '✅ Qdrant向量数据库初始化完成', '✅ 数据库初始化完成', '✅ 资源清理完成', '🚀 正在初始化应用...', '🛑 正在关闭应用...']

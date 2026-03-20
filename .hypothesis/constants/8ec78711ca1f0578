@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\url_filter.py
+# hypothesis_version: 6.148.8
+
+['$', '(?s:', ')\\Z', '.*', '.*#.*', '.*/assets/.*', '.*/fonts/.*', '.*/images/.*', '.*/img/.*', '.*/static/.*', '/', '\\Z', '^', '不匹配任何白名单规则', '空URL']

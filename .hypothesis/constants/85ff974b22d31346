@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\api\media_crawler.py
+# hypothesis_version: 6.148.8
+
+[400, 500, '/api/media-crawler', '/login', '/search', '/supported-platforms', 'B站', 'Cookie', 'MediaCrawler', 'bilibili', 'comments', 'default', 'douyin', 'icon', 'id', 'likes', 'logged_in', 'name', 'platforms', 'weibo', 'xhs', '小红书', "平台列表，默认 ['xhs']", '微博', '抖音', '搜索关键词', '未登录', '每个平台最大结果数', '请先扫码登录对应平台', '🎵', '📱', '📺', '🔴']

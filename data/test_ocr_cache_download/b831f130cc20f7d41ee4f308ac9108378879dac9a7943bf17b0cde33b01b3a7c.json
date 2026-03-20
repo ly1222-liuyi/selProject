@@ -1,0 +1,7 @@
+{
+  "url": "https://invalid-url-that-does-not-exist.com/image.jpg",
+  "text": "Extracted text",
+  "confidence": 0.95,
+  "timestamp": "2026-01-25T11:05:25.023890",
+  "version": "1.0"
+}

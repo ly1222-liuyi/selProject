@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\xinference_client.py
+# hypothesis_version: 6.148.8
+
+[30.0, 'Authorization', 'data', 'documents', 'embedding', 'input', 'model', 'query', 'results', 'top_n']

@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\models\crawl_history.py
+# hypothesis_version: 6.148.8
+
+['CASCADE', 'completed', 'crawl_history', 'crawled_at', 'crawled_urls', 'crawler_tasks.id', 'created_at', 'documents_created', 'documents_updated', 'error', 'error_logs', 'errors_count', 'failed', 'pages_crawled', 'reason', 'running', 'skipped_urls', 'start_time', 'status', 'stopped', 'time', 'title', 'url']

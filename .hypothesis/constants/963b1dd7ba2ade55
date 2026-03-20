@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\ocr\ocr_cache.py
+# hypothesis_version: 6.148.8
+
+[0.0, 1024, '*.json', '1.0', 'cache_dir', 'confidence', 'data/ocr_cache', 'entry_count', 'error', 'expiration_days', 'r', 'text', 'timestamp', 'total_size_bytes', 'total_size_mb', 'url', 'utf-8', 'version', 'w']

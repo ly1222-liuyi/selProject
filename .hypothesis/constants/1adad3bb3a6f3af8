@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\scheduler.py
+# hypothesis_version: 6.148.8
+
+['*', '*/', ',', '-', '0 * * * *', '0 0 * * *', '0 0 * * 0', '0 0 1 * *', 'cron', 'daily', 'hourly', 'label', 'monthly', 'weekly', '未设置', '每周', '每天', '每小时', '每月']

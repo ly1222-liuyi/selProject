@@ -1,0 +1,6 @@
+Default Doc After Delete: Deleted
+Smart Doc After Delete: Deleted
+Test 1 SUCCESS: Default -> Smart deletion working.
+Default Doc After Smart Delete: Deleted
+Smart Doc After Smart Delete: Deleted
+Test 2 SUCCESS: Smart -> Default deletion working.

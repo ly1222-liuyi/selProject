@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\qdrant_client.py
+# hypothesis_version: 6.148.8
+
+[1024, '/collections', 'Collection', 'Content-Type', 'GET', 'POST', 'PUT', 'QdrantClientWrapper', 'application/json', 'collections', 'config', 'distance', 'filter', 'id', 'key', 'limit', 'match', 'must', 'name', 'payload', 'points', 'points_count', 'result', 'score', 'size', 'status', 'unknown', 'utf-8', 'value', 'vector', 'vectors', 'vectors_count', 'with_payload']

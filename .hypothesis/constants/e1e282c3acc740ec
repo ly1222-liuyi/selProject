@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\api\security.py
+# hypothesis_version: 6.148.8
+
+[100, 404, '/api/security', '/reports', '/reports/{report_id}', ':', 'critical', 'domain', 'end_time', 'evidence', 'external_links', 'external_links_count', 'found_on', 'high', 'info', 'issues', 'issues_count', 'issues_summary', 'items', 'low', 'medium', 'message', 'pages_scanned', 'scanned_pages', 'security', 'severity', 'start_time', 'status', 'success', 'task_id', 'total', 'url', '删除成功', '报告不存在']

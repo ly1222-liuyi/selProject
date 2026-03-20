@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\models\crawler_config.py
+# hypothesis_version: 6.148.8
+
+[100, 1000, '*.7z', '*.bmp', '*.css', '*.doc', '*.docx', '*.eot', '*.gif', '*.gz', '*.ico', '*.jpeg', '*.jpg', '*.js', '*.pdf', '*.png', '*.ppt', '*.pptx', '*.rar', '*.svg', '*.tar', '*.ttf', '*.woff', '*.woff2', '*.xls', '*.xlsx', '*.zip', '*/assets/*', '*/static/*', 'crawler_config', 'default_crawl_mode', 'default_max_depth', 'default_max_pages', 'recursive', 'updated_at']

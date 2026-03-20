@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\ocr\ocr_components.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.6, 30.0, '\n[图片文字内容]', '--psm 6', 'OCRConfig', 'OCR_CACHE_ENABLED', 'OCR_ENABLED', 'OCR_ENGINE', 'OCR_MAX_IMAGES', 'OCR_TEXT_THRESHOLD', 'OCR_TIMEOUT', 'avg_processing_time', 'cache_hit_rate', 'ch', 'chi_sim+chi_tra+eng', 'cloud', 'data/ocr_cache', 'images_cached', 'images_failed', 'images_processed', 'paddleocr', 'success_rate', 'tesseract', '该笔记内容为空']

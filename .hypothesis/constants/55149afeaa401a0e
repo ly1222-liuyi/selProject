@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\config.py
+# hypothesis_version: 6.148.8
+
+[0.5, 6333, 6379, 8000, 30000, '.env', '0.0.0.0', '0.1.0', 'INFO', 'bge-large-zh-v1.5', 'bge-reranker-large', 'gpt-3.5-turbo', 'ignore', 'localhost', 'logs/app.log', 'policy_documents', 'utf-8']

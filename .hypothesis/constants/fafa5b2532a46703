@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\schemas\policy_document.py
+# hypothesis_version: 6.148.8
+
+[200, 500, '发布时间', '文档摘要', '文档标题', '文档正文内容', '来源URL', '来源学院/部门', '标签列表', '额外元数据']

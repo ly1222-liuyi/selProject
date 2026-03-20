@@ -1,0 +1,4 @@
+# file: C:\Users\刘亿\Desktop\selProject\app\services\document_parser.py
+# hypothesis_version: 6.148.8
+
+[0.2, 0.3, 0.5, 0.6, 1.67, 3.3, 100, 500, 1000, '!', '.', '.csv', '.docx', '.htm', '.html', '.markdown', '.md', '.pdf', '.txt', '?', 'DOCX解析库未安装', 'PDF解析库未安装', '\\n\\s*\\n', '^[\\d]+[、.．\\s]', '^[一二三四五六七八九十]+[、.．]', 'char_count', 'content', 'gbk', 'heading', 'latin-1', 'paragraph', 'pdf', 'section', 'title', 'token_count', 'type', 'utf-8', '。', '一', '标题', '鿿', '！', '？']
